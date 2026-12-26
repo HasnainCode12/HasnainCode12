@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Featured Projects"><title>Featured Projects</title><style>text{font:900 34px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;letter-spacing:6px;text-anchor:middle}
+.l{animation:p 2.4s ease-in-out infinite alternate}@keyframes p{from{opacity:.25}to{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="1200"><stop offset="0" stop-color="#0891b2"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs>
+<rect width="1200" height="64" rx="14" fill="url(#g)"/>
+<text x="600" y="44" fill="#fff">FEATURED PROJECTS</text>
+<g class="l" fill="#fff"><path d="M36 20l16 12-16 12zM62 20l16 12-16 12z"/><path d="M1164 20l-16 12 16 12zM1138 20l-16 12 16 12z"/></g></svg>
