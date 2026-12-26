@@ -40,10 +40,5 @@ exploring:
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HasnainCode12&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HasnainCode12&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="165"/>
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/HasnainCode12/HasnainCode12/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
 </p>
